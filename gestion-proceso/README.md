@@ -1,5 +1,3 @@
-> **DEMO.** Datos de ejemplo y personas ficticias. No es evidencia real de EXXN Engineering, AI And Telecom, S.L.
-
 # Gestión del proceso (PSM-05 §7)
 
 | Registro | Fichero | Plantilla |

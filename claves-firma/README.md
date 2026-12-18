@@ -1,5 +1,3 @@
-> **DEMO.** Datos de ejemplo y personas ficticias. No es evidencia real de EXXN Engineering, AI And Telecom, S.L.
-
 # Claves de firma (PSM-06 §4, SM-8)
 
 | Fichero | Registro |
@@ -8,4 +6,4 @@
 | `autorizados.md` | Personas autorizadas y equipos de firma |
 | `registro-firmas.md` | Cada firma realizada, con el hash del fichero |
 
-Acceso restringido.
+Acceso restringido. Se revisan una vez al año en la revisión anual (PSM-05 §6).

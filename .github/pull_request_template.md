@@ -2,7 +2,7 @@
 Resumen del documento o registro que se crea o modifica.
 
 ## Issue o acción
-Cierra #
+Closes #
 
 ## Lista de comprobación
 - [ ] El cambio parte de una Issue o de una acción de la revisión anual
